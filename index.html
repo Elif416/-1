@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>像素解谜游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>像素解谜游戏</h1>
+            <div class="game-info">
+                <span id="level-info">关卡: 1</span>
+                <span id="game-status">状态: 准备中</span>
+            </div>
+        </header>
+        
+        <main class="game-main">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="game-controls">
+                <button id="startBtn" class="btn">开始游戏</button>
+                <button id="restartBtn" class="btn">重新开始</button>
+                <button id="selectLevelBtn" class="btn">选择关卡</button>
+                <span id="skill-info" class="info">技能次数: <span id="skill-left">0</span></span>
+            </div>
+            <div class="skill-controls">
+                <button id="undoBtn" class="btn">撤销</button>
+                <button id="anchorBtn" class="btn">Ulpianus - 锚钩</button>
+                <button id="pullBtn" class="btn">Gladiia - 拉取</button>
+                <button id="summonBtn" class="btn">Skadi - 召唤</button>
+                <button id="teleportBtn" class="btn">Skadi - 传送</button>
+                <button id="cleanseBtn" class="btn">Specter - 净化</button>
+            </div>
+        </main>
+        
+        <div id="levelSelect" class="level-select hidden">
+            <h3>选择关卡</h3>
+            <div class="level-list">
+                <button class="level-btn" data-level="0">关卡 1</button>
+                <button class="level-btn" data-level="1">关卡 2</button>
+                <button class="level-btn" data-level="2">关卡 3</button>
+            </div>
+            <button id="closeLevelSelect" class="btn">关闭</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
